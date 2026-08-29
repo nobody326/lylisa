@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>A New Journey Begins 🚀</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- ================================= -->
+    <!-- MUSIC -->
+    <!-- ================================= -->
+
+    <audio
+        id="music1"
+        loop
+        preload="auto">
+
+        <source
+            src="lagu1.mp3"
+            type="audio/mpeg">
+
+    </audio>
+
+
+    <audio
+        id="music2"
+        loop
+        preload="auto">
+
+        <!--
+        JIKA FILE KEDUA BERNAMA lagu1.mpeg
+        GANTI lagu2.mp3 MENJADI lagu1.mpeg
+        -->
+
+        <source
+            src="lagu2.mp3"
+            type="audio/mpeg">
+
+    </audio>
+
+
+
+    <!-- ================================= -->
+    <!-- SPACE BACKGROUND -->
+    <!-- ================================= -->
+
+    <div class="space-background">
+
+        <div class="stars stars-1"></div>
+
+        <div class="stars stars-2"></div>
+
+        <div class="stars stars-3"></div>
+
+        <div class="nebula"></div>
+
+    </div>
+
+
+
+    <!-- ================================= -->
+    <!-- MILKY WAY -->
+    <!-- ================================= -->
+
+    <div class="milky-way">
+
+        <div class="galaxy-core"></div>
+
+        <div class="galaxy-arm arm-1"></div>
+
+        <div class="galaxy-arm arm-2"></div>
+
+        <div class="galaxy-arm arm-3"></div>
+
+        <div class="galaxy-arm arm-4"></div>
+
+        <div
+            class="galaxy-stars"
+            id="galaxyStars">
+        </div>
+
+
+        <!-- ORBIT SYSTEM -->
+
+        <div class="orbit-system">
+
+            <div class="orbit-path orbit-small">
+
+                <div
+                    class="orbiting-planet planet-purple">
+                </div>
+
+            </div>
+
+
+            <div class="orbit-path orbit-medium">
+
+                <div
+                    class="orbiting-planet planet-blue">
+                </div>
+
+            </div>
+
+
+            <div class="orbit-path orbit-large">
+
+                <div
+                    class="orbiting-planet planet-orange">
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ================================= -->
+    <!-- OPENING -->
+    <!-- ================================= -->
+
+    <section
+        id="opening"
+        class="screen active">
+
+        <div class="opening-content">
+
+            <div class="signal">
+
+                ✦ INCOMING TRANSMISSION ✦
+
+            </div>
+
+
+            <h1>
+
+                A New Journey
+
+                <span>
+                    Begins
+                </span>
+
+            </h1>
+
+
+            <p class="subtitle">
+
+                Somewhere in this universe,
+
+                <br>
+
+                a new chapter is waiting for you...
+
+            </p>
+
+
+            <button
+                id="startButton"
+                class="main-button">
+
+                📡 Open Transmission
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================= -->
+    <!-- JOURNEY -->
+    <!-- ================================= -->
+
+    <section
+        id="journey"
+        class="screen">
+
+        <div class="camera">
+
+            <div class="journey-space">
+
+
+                <!-- METEOR -->
+
+                <div class="meteor"></div>
+
+
+
+                <!-- ================================= -->
+                <!-- PLANET 1 -->
+                <!-- ================================= -->
+
+                <div
+                    class="planet planet-one"
+                    data-message="past">
+
+                    <div
+                        class="planet-body">
+                    </div>
+
+                    <div
+                        class="planet-ring">
+                    </div>
+
+                    <span class="planet-label">
+
+                        THE PAST
+
+                    </span>
+
+                </div>
+
+
+
+                <!-- ================================= -->
+                <!-- PLANET 2 -->
+                <!-- ================================= -->
+
+                <div
+                    class="planet planet-two"
+                    data-message="present">
+
+                    <div
+                        class="planet-body earth">
+                    </div>
+
+                    <span class="planet-label">
+
+                        TODAY
+
+                    </span>
+
+                </div>
+
+
+
+                <!-- ================================= -->
+                <!-- PLANET 3 -->
+                <!-- ================================= -->
+
+                <div
+                    class="planet planet-three"
+                    data-message="future">
+
+                    <div
+                        class="planet-body future-planet">
+                    </div>
+
+                    <span class="planet-label">
+
+                        THE FUTURE
+
+                    </span>
+
+                </div>
+
+
+
+                <!-- ================================= -->
+                <!-- SPACESHIP -->
+                <!-- ================================= -->
+
+                <div class="spaceship">
+
+                    <div class="ship-body">
+
+                        🚀
+
+                    </div>
+
+                    <div class="engine-fire">
+
+                        ✦
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- ================================= -->
+                <!-- JOURNEY TEXT -->
+                <!-- ================================= -->
+
+                <div class="journey-text">
+
+                    <div class="small-title">
+
+                        WELCOME, TRAVELER
+
+                    </div>
+
+
+                    <h2>
+
+                        Your journey
+
+                        <br>
+
+                        begins here.
+
+                    </h2>
+
+
+                    <p>
+
+                        Explore the planets
+
+                        <br>
+
+                        and discover the messages
+
+                        <br>
+
+                        waiting for you.
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- ================================= -->
+                <!-- PROGRESS -->
+                <!-- ================================= -->
+
+                <div class="progress">
+
+                    <span id="progressText">
+
+                        0 / 3
+
+                    </span>
+
+
+                    <div class="progress-bar">
+
+                        <div
+                            id="progressFill">
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================= -->
+    <!-- MESSAGE BOX -->
+    <!-- ================================= -->
+
+    <div
+        id="messageBox"
+        class="message-box">
+
+        <div class="message-content">
+
+
+            <button
+                id="closeMessage"
+                class="close-button">
+
+                ×
+
+            </button>
+
+
+            <div
+                id="messageIcon"
+                class="message-icon">
+
+                ✦
+
+            </div>
+
+
+            <h2
+                id="messageTitle">
+
+                Title
+
+            </h2>
+
+
+            <p
+                id="messageText">
+
+                Message
+
+            </p>
+
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ================================= -->
+    <!-- FINAL MESSAGE -->
+    <!-- ================================= -->
+
+    <section
+        id="finalMessage"
+        class="screen">
+
+        <div class="final-content">
+
+
+            <div class="celebration">
+
+                ✦ ✧ ✦
+
+            </div>
+
+
+            <div class="signal">
+
+                TRANSMISSION COMPLETE
+
+            </div>
+
+
+            <h1>
+
+                Congratulations!
+
+            </h1>
+
+
+            <p class="final-highlight">
+
+                You made it.
+
+            </p>
+
+
+            <p>
+
+                One journey has ended,
+
+                <br>
+
+                and another one is about to begin.
+
+            </p>
+
+
+            <button
+                id="personalButton"
+                class="main-button">
+
+                💌 One Last Message
+
+            </button>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================= -->
+    <!-- PERSONAL MESSAGE -->
+    <!-- ================================= -->
+
+    <section
+        id="personalMessage"
+        class="screen">
+
+        <div class="personal-content">
+
+
+            <div class="signal">
+
+                ✦ ONE LAST TRANSMISSION ✦
+
+            </div>
+
+
+
+            <!-- ================================= -->
+            <!-- MEMORY GALLERY -->
+            <!-- ================================= -->
+
+            <div class="memory-gallery">
+
+
+                <div class="memory-photo photo-1">
+
+                    <div class="photo-frame">
+
+                        <img
+                            src="foto1.jpeg"
+                            alt="Memory 1">
+
+                    </div>
+
+                    <span class="photo-star">
+
+                        ✦
+
+                    </span>
+
+                </div>
+
+
+
+                <div class="memory-photo photo-2">
+
+                    <div class="photo-frame">
+
+                        <img
+                            src="foto2.jpeg"
+                            alt="Memory 2">
+
+                    </div>
+
+                    <span class="photo-star">
+
+                        ✧
+
+                    </span>
+
+                </div>
+
+
+
+                <div class="memory-photo photo-3">
+
+                    <div class="photo-frame">
+
+                        <img
+                            src="foto3.jpeg"
+                            alt="Memory 3">
+
+                    </div>
+
+                    <span class="photo-star">
+
+                        ✧
+
+                    </span>
+
+                </div>
+
+
+
+                <div class="memory-photo photo-4">
+
+                    <div class="photo-frame">
+
+                        <img
+                            src="foto4.jpeg"
+                            alt="Memory 4">
+
+                    </div>
+
+                    <span class="photo-star">
+
+                        ✦
+
+                    </span>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- ================================= -->
+            <!-- PERSONAL TEXT -->
+            <!-- ================================= -->
+
+            <p id="personalText"></p>
+
+
+            <div class="personal-ending">
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================= -->
+    <!-- JAVASCRIPT -->
+    <!-- ================================= -->
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>

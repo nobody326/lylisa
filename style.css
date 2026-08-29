@@ -1,0 +1,1596 @@
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    background: #02030a;
+    color: white;
+    font-family: "Segoe UI", Arial, sans-serif;
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   SPACE BACKGROUND
+========================================================= */
+
+.space-background {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle at 20% 30%,
+            rgba(72, 44, 150, 0.25),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 80% 70%,
+            rgba(20, 80, 180, 0.18),
+            transparent 35%
+        ),
+        #02030a;
+
+    z-index: -10;
+}
+
+
+/* =========================================================
+   STARS
+========================================================= */
+
+.stars {
+    position: absolute;
+    inset: -100%;
+    background-image:
+        radial-gradient(
+            white 1px,
+            transparent 1px
+        );
+}
+
+.stars-1 {
+    background-size: 80px 80px;
+    opacity: 0.6;
+    animation: starMove 30s linear infinite;
+}
+
+.stars-2 {
+    background-size: 120px 120px;
+    opacity: 0.35;
+    animation: starMove 50s linear infinite reverse;
+}
+
+.stars-3 {
+    background-size: 200px 200px;
+    opacity: 0.2;
+    animation: starMove 70s linear infinite;
+}
+
+@keyframes starMove {
+
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(200px);
+    }
+}
+
+
+/* =========================================================
+   NEBULA
+========================================================= */
+
+.nebula {
+    position: absolute;
+
+    width: 450px;
+    height: 450px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(100, 50, 180, 0.18),
+            transparent 70%
+        );
+
+    filter: blur(60px);
+
+    top: 20%;
+    left: 40%;
+}
+
+
+/* =========================================================
+   SCREEN
+========================================================= */
+
+.screen {
+    position: absolute;
+    inset: 0;
+
+    display: none;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    width: 100%;
+    height: 100%;
+}
+
+.screen.active {
+    display: flex;
+}
+
+
+/* =========================================================
+   OPENING
+========================================================= */
+
+.opening-content {
+    width: 90%;
+    max-width: 600px;
+    padding: 20px;
+
+    animation: fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =========================================================
+   SIGNAL
+========================================================= */
+
+.signal {
+    font-size: 10px;
+    letter-spacing: 4px;
+    opacity: 0.6;
+
+    margin-bottom: 20px;
+}
+
+
+/* =========================================================
+   MAIN TITLE
+========================================================= */
+
+h1 {
+    font-size: clamp(42px, 6vw, 72px);
+    line-height: 1;
+    font-weight: 300;
+
+    letter-spacing: -2px;
+}
+
+h1 span {
+    display: block;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   SUBTITLE
+========================================================= */
+
+.subtitle {
+    margin-top: 25px;
+    margin-bottom: 30px;
+
+    line-height: 1.7;
+
+    font-size: 15px;
+
+    opacity: 0.65;
+}
+
+
+/* =========================================================
+   BUTTON
+========================================================= */
+
+.main-button {
+    padding: 12px 24px;
+
+    border-radius: 50px;
+
+    border: 1px solid rgba(255,255,255,0.3);
+
+    background: rgba(255,255,255,0.05);
+
+    color: white;
+
+    font-size: 13px;
+
+    cursor: pointer;
+
+    backdrop-filter: blur(10px);
+
+    transition: 0.4s;
+}
+
+.main-button:hover {
+    background: white;
+    color: black;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 10px 40px
+        rgba(255,255,255,0.15);
+}
+
+
+/* =========================================================
+   JOURNEY
+========================================================= */
+
+#journey {
+    overflow: hidden;
+}
+
+.camera {
+    position: absolute;
+    inset: 0;
+
+    overflow: hidden;
+}
+
+.journey-space {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    transform-origin: center center;
+
+    transition:
+        transform 1.2s
+        cubic-bezier(
+            0.22,
+            1,
+            0.36,
+            1
+        );
+}
+
+
+/* =========================================================
+   PLANETS
+========================================================= */
+
+.planet {
+    position: absolute;
+
+    width: 110px;
+    height: 110px;
+
+    cursor: pointer;
+
+    transition: 0.5s;
+}
+
+.planet:hover {
+    transform: scale(1.12);
+}
+
+
+/* =========================================================
+   PLANET BODY
+========================================================= */
+
+.planet-body {
+    width: 100%;
+    height: 100%;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle at 35% 30%,
+            #bca7ff,
+            #5d3da5 40%,
+            #1c123e
+        );
+
+    box-shadow:
+        inset -20px -15px 30px
+        rgba(0,0,0,0.5),
+
+        0 0 40px
+        rgba(130,90,255,0.4);
+}
+
+
+/* =========================================================
+   EARTH
+========================================================= */
+
+.earth {
+    background:
+        radial-gradient(
+            circle at 35% 30%,
+            #8be4ff,
+            #1764a0 45%,
+            #09233d
+        );
+
+    box-shadow:
+        inset -20px -15px 30px
+        rgba(0,0,0,0.5),
+
+        0 0 40px
+        rgba(40,160,255,0.4);
+}
+
+
+/* =========================================================
+   FUTURE PLANET
+========================================================= */
+
+.future-planet {
+    background:
+        radial-gradient(
+            circle at 35% 30%,
+            #ffe9a3,
+            #d66b2e 45%,
+            #4d1608
+        );
+
+    box-shadow:
+        inset -20px -15px 30px
+        rgba(0,0,0,0.5),
+
+        0 0 40px
+        rgba(255,150,60,0.5);
+}
+
+
+/* =========================================================
+   PLANET RING
+========================================================= */
+
+.planet-ring {
+    position: absolute;
+
+    width: 150px;
+    height: 40px;
+
+    border:
+        5px solid
+        rgba(210,190,255,0.5);
+
+    border-radius: 50%;
+
+    top: 50%;
+    left: 50%;
+
+    transform:
+        translate(-50%, -50%)
+        rotate(-20deg);
+}
+
+
+/* =========================================================
+   PLANET LABEL
+========================================================= */
+
+.planet-label {
+    position: absolute;
+
+    top: 125px;
+
+    left: 0;
+
+    width: 100%;
+
+    font-size: 9px;
+
+    letter-spacing: 3px;
+
+    opacity: 0.6;
+}
+
+
+/* =========================================================
+   PLANET POSITIONS
+========================================================= */
+
+.planet-one {
+    left: 12%;
+    top: 27%;
+}
+
+.planet-two {
+    left: 45%;
+    top: 53%;
+}
+
+.planet-three {
+    right: 12%;
+    top: 24%;
+}
+
+
+/* =========================================================
+   SPACESHIP
+========================================================= */
+
+.spaceship {
+    position: absolute;
+
+    left: 50%;
+    top: 72%;
+
+    font-size: 42px;
+
+    animation:
+        spaceshipFloat
+        4s ease-in-out infinite;
+}
+
+@keyframes spaceshipFloat {
+
+    0%,
+    100% {
+        transform:
+            translateY(0)
+            rotate(-5deg);
+    }
+
+    50% {
+        transform:
+            translateY(-15px)
+            rotate(5deg);
+    }
+}
+
+
+/* =========================================================
+   ENGINE
+========================================================= */
+
+.engine-fire {
+    position: absolute;
+
+    left: 13px;
+    top: 38px;
+
+    font-size: 12px;
+
+    animation:
+        enginePulse
+        0.3s infinite alternate;
+}
+
+@keyframes enginePulse {
+
+    from {
+        transform: scale(0.7);
+        opacity: 0.5;
+    }
+
+    to {
+        transform: scale(1.3);
+        opacity: 1;
+    }
+}
+
+
+/* =========================================================
+   JOURNEY TEXT
+========================================================= */
+
+.journey-text {
+    position: absolute;
+
+    top: 8%;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: 300px;
+}
+
+.small-title {
+    font-size: 9px;
+
+    letter-spacing: 4px;
+
+    opacity: 0.5;
+}
+
+.journey-text h2 {
+    font-size: 30px;
+
+    font-weight: 300;
+
+    margin: 10px 0;
+}
+
+.journey-text p {
+    font-size: 13px;
+
+    opacity: 0.5;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   PROGRESS
+========================================================= */
+
+.progress {
+    position: absolute;
+
+    bottom: 25px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: 150px;
+}
+
+#progressText {
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+    opacity: 0.5;
+}
+
+.progress-bar {
+    height: 2px;
+
+    background:
+        rgba(255,255,255,0.15);
+
+    margin-top: 8px;
+}
+
+#progressFill {
+    height: 100%;
+
+    width: 0%;
+
+    background: white;
+
+    transition: 0.5s;
+}
+
+
+/* =========================================================
+   METEOR
+========================================================= */
+
+.meteor {
+    position: absolute;
+
+    width: 2px;
+    height: 70px;
+
+    background:
+        linear-gradient(
+            white,
+            transparent
+        );
+
+    transform: rotate(45deg);
+
+    top: -70px;
+    left: 70%;
+
+    animation:
+        meteorFall
+        6s linear infinite;
+}
+
+@keyframes meteorFall {
+
+    0% {
+        transform:
+            translate(0,0)
+            rotate(45deg);
+
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    40% {
+        opacity: 1;
+    }
+
+    50% {
+        transform:
+            translate(-400px,400px)
+            rotate(45deg);
+
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
+
+
+/* =========================================================
+   MESSAGE BOX
+========================================================= */
+
+.message-box {
+    position: fixed;
+
+    inset: 0;
+
+    display: none;
+
+    justify-content: center;
+    align-items: center;
+
+    background:
+        rgba(0,0,0,0.65);
+
+    backdrop-filter: blur(15px);
+
+    z-index: 100;
+}
+
+.message-box.show {
+    display: flex;
+}
+
+.message-content {
+    position: relative;
+
+    width: min(420px, 85%);
+
+    padding: 35px 30px;
+
+    background:
+        rgba(10,10,25,0.95);
+
+    border:
+        1px solid
+        rgba(255,255,255,0.15);
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 30px 100px
+        rgba(0,0,0,0.6);
+
+    animation:
+        messageAppear
+        0.5s ease;
+}
+
+@keyframes messageAppear {
+
+    from {
+        opacity: 0;
+
+        transform:
+            scale(0.8)
+            translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            scale(1)
+            translateY(0);
+    }
+}
+
+.close-button {
+    position: absolute;
+
+    right: 15px;
+    top: 10px;
+
+    border: none;
+
+    background: none;
+
+    color: white;
+
+    font-size: 22px;
+
+    cursor: pointer;
+}
+
+.message-icon {
+    font-size: 28px;
+
+    margin-bottom: 15px;
+}
+
+.message-content h2 {
+    font-size: 25px;
+
+    margin-bottom: 15px;
+}
+
+.message-content p {
+    font-size: 14px;
+
+    line-height: 1.8;
+
+    opacity: 0.7;
+}
+
+
+/* =========================================================
+   FINAL MESSAGE
+========================================================= */
+
+.final-content {
+    width: 90%;
+
+    max-width: 600px;
+
+    padding: 20px;
+}
+
+.celebration {
+    font-size: 22px;
+
+    letter-spacing: 10px;
+
+    margin-bottom: 20px;
+}
+
+.final-content h1 {
+    font-size:
+        clamp(40px, 6vw, 70px);
+
+    margin-bottom: 20px;
+}
+
+.final-highlight {
+    font-size: 20px;
+
+    opacity: 1 !important;
+
+    margin-bottom: 10px;
+}
+
+.final-content p {
+    font-size: 14px;
+
+    line-height: 1.7;
+
+    opacity: 0.65;
+
+    margin-bottom: 15px;
+}
+
+
+/* =========================================================
+   PERSONAL MESSAGE
+========================================================= */
+
+#personalMessage {
+    overflow: hidden;
+}
+
+.personalMessage {
+    z-index: 20;
+
+    text-align: center;
+
+    padding: 10px;
+}
+
+.personal-content {
+    position: relative;
+
+    width: min(600px, 90%);
+
+    height: auto;
+
+    margin: auto;
+}
+
+.personal-content .signal {
+    margin-bottom: 12px;
+}
+
+
+/* =========================================================
+   MEMORY GALLERY
+========================================================= */
+
+.memory-gallery {
+    position: relative;
+
+    width: 100%;
+
+    max-width: 380px;
+
+    height: 170px;
+
+    margin: 5px auto 15px;
+}
+
+
+/* =========================================================
+   MEMORY PHOTO
+========================================================= */
+
+.memory-photo {
+    position: absolute;
+
+    width: 70px;
+    height: 85px;
+
+    padding: 5px;
+
+    background:
+        rgba(255,255,255,0.08);
+
+    border:
+        1px solid
+        rgba(255,255,255,0.25);
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 0 18px
+        rgba(150,100,255,0.2);
+
+    opacity: 0.9;
+
+    transition: 0.4s;
+
+    z-index: 2;
+}
+
+.memory-photo:hover {
+    transform:
+        scale(1.08)
+        rotate(0deg);
+
+    opacity: 1;
+
+    z-index: 10;
+}
+
+
+/* =========================================================
+   PHOTO FRAME
+========================================================= */
+
+.photo-frame {
+    width: 100%;
+    height: 100%;
+
+    overflow: hidden;
+
+    border-radius: 5px;
+}
+
+.photo-frame img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+
+/* =========================================================
+   PHOTO POSITIONS
+========================================================= */
+
+.photo-1 {
+    left: 12%;
+    top: 5%;
+
+    transform: rotate(-8deg);
+}
+
+.photo-2 {
+    right: 12%;
+    top: 5%;
+
+    transform: rotate(8deg);
+}
+
+.photo-3 {
+    left: 20%;
+    bottom: 0;
+
+    transform: rotate(6deg);
+}
+
+.photo-4 {
+    right: 20%;
+    bottom: 0;
+
+    transform: rotate(-6deg);
+}
+
+
+/* =========================================================
+   PHOTO STAR
+========================================================= */
+
+.photo-star {
+    position: absolute;
+
+    font-size: 10px;
+
+    top: -10px;
+    right: -8px;
+
+    opacity: 0.8;
+}
+
+
+/* =========================================================
+   PERSONAL TEXT
+========================================================= */
+
+#personalText {
+    width: 100%;
+
+    max-width: 500px;
+
+    margin: 0 auto;
+
+    padding: 0 10px;
+
+    white-space: pre-line;
+
+    line-height: 1.65;
+
+    font-size: 13px;
+
+    text-align: center;
+
+    opacity: 0.8;
+}
+
+
+/* =========================================================
+   PERSONAL ENDING
+========================================================= */
+
+.personal-ending {
+    margin-top: 10px;
+
+    font-size: 18px;
+
+    opacity: 0.7;
+}
+
+
+/* =========================================================
+   CAMERA FOCUS
+========================================================= */
+
+.journey-space.focus-one {
+    transform:
+        scale(1.4)
+        translate(12%, 7%);
+}
+
+.journey-space.focus-two {
+    transform:
+        scale(1.4)
+        translate(0%, -7%);
+}
+
+.journey-space.focus-three {
+    transform:
+        scale(1.4)
+        translate(-12%, 7%);
+}
+
+
+/* =========================================================
+   VISITED PLANET
+========================================================= */
+
+.planet.visited {
+    filter:
+        brightness(1.3)
+        drop-shadow(
+            0 0 20px
+            rgba(255,255,255,0.7)
+        );
+}
+
+.planet.visited::after {
+    content: "✓";
+
+    position: absolute;
+
+    top: -10px;
+    right: -10px;
+
+    width: 22px;
+    height: 22px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background:
+        rgba(255,255,255,0.9);
+
+    color: black;
+
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   MILKY WAY
+========================================================= */
+
+.milky-way {
+    position: fixed;
+
+    inset: 0;
+
+    overflow: hidden;
+
+    pointer-events: none;
+
+    z-index: -6;
+
+    animation:
+        galaxySlowRotation
+        120s linear infinite;
+}
+
+@keyframes galaxySlowRotation {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* =========================================================
+   GALAXY CORE
+========================================================= */
+
+.galaxy-core {
+    position: absolute;
+
+    width: 180px;
+    height: 180px;
+
+    left: 50%;
+    top: 50%;
+
+    transform:
+        translate(-50%, -50%);
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+
+            rgba(255,255,255,0.8)
+            0%,
+
+            rgba(190,150,255,0.5)
+            10%,
+
+            rgba(110,70,200,0.2)
+            35%,
+
+            transparent
+            70%
+        );
+
+    filter: blur(12px);
+
+    box-shadow:
+        0 0 80px
+        rgba(160,100,255,0.4);
+}
+
+
+/* =========================================================
+   GALAXY ARMS
+========================================================= */
+
+.galaxy-arm {
+    position: absolute;
+
+    width: 700px;
+    height: 180px;
+
+    left: 50%;
+    top: 50%;
+
+    transform-origin: center;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            ellipse,
+
+            rgba(170,130,255,0.12),
+
+            rgba(100,70,180,0.06),
+
+            transparent 70%
+        );
+
+    filter: blur(12px);
+}
+
+.arm-1 {
+    transform:
+        translate(-50%, -50%)
+        rotate(0deg);
+}
+
+.arm-2 {
+    transform:
+        translate(-50%, -50%)
+        rotate(90deg);
+}
+
+.arm-3 {
+    transform:
+        translate(-50%, -50%)
+        rotate(180deg);
+}
+
+.arm-4 {
+    transform:
+        translate(-50%, -50%)
+        rotate(270deg);
+}
+
+
+/* =========================================================
+   GALAXY STARS
+========================================================= */
+
+.galaxy-stars {
+    position: absolute;
+    inset: 0;
+}
+
+.galaxy-star {
+    position: absolute;
+
+    width: 2px;
+    height: 2px;
+
+    border-radius: 50%;
+
+    background: white;
+
+    opacity: 0.6;
+
+    animation:
+        starTwinkle
+        3s ease-in-out infinite;
+}
+
+@keyframes starTwinkle {
+
+    0%,
+    100% {
+        opacity: 0.2;
+
+        transform:
+            scale(0.7);
+    }
+
+    50% {
+        opacity: 1;
+
+        transform:
+            scale(1.4);
+    }
+}
+
+
+/* =========================================================
+   ORBIT SYSTEM
+========================================================= */
+
+.orbit-system {
+    position: absolute;
+
+    left: 50%;
+    top: 50%;
+
+    width: 100%;
+    height: 100%;
+
+    transform:
+        translate(-50%, -50%);
+}
+
+
+/* =========================================================
+   ORBIT PATH
+========================================================= */
+
+.orbit-path {
+    position: absolute;
+
+    left: 50%;
+    top: 50%;
+
+    border:
+        1px solid
+        rgba(255,255,255,0.06);
+
+    border-radius: 50%;
+}
+
+
+/* =========================================================
+   SMALL ORBIT
+========================================================= */
+
+.orbit-small {
+    width: 260px;
+    height: 130px;
+
+    transform:
+        translate(-50%, -50%)
+        rotate(-20deg);
+
+    animation:
+        orbitSmall
+        15s linear infinite;
+}
+
+
+/* =========================================================
+   MEDIUM ORBIT
+========================================================= */
+
+.orbit-medium {
+    width: 400px;
+    height: 200px;
+
+    transform:
+        translate(-50%, -50%)
+        rotate(20deg);
+
+    animation:
+        orbitMedium
+        25s linear infinite reverse;
+}
+
+
+/* =========================================================
+   LARGE ORBIT
+========================================================= */
+
+.orbit-large {
+    width: 560px;
+    height: 280px;
+
+    transform:
+        translate(-50%, -50%)
+        rotate(-10deg);
+
+    animation:
+        orbitLarge
+        40s linear infinite;
+}
+
+
+/* =========================================================
+   ORBIT ANIMATION
+========================================================= */
+
+@keyframes orbitSmall {
+
+    from {
+        transform:
+            translate(-50%, -50%)
+            rotate(-20deg);
+    }
+
+    to {
+        transform:
+            translate(-50%, -50%)
+            rotate(340deg);
+    }
+}
+
+@keyframes orbitMedium {
+
+    from {
+        transform:
+            translate(-50%, -50%)
+            rotate(20deg);
+    }
+
+    to {
+        transform:
+            translate(-50%, -50%)
+            rotate(-340deg);
+    }
+}
+
+@keyframes orbitLarge {
+
+    from {
+        transform:
+            translate(-50%, -50%)
+            rotate(-10deg);
+    }
+
+    to {
+        transform:
+            translate(-50%, -50%)
+            rotate(350deg);
+    }
+}
+
+
+/* =========================================================
+   ORBITING PLANETS
+========================================================= */
+
+.orbiting-planet {
+    position: absolute;
+
+    top: -6px;
+    left: 50%;
+
+    transform:
+        translateX(-50%);
+
+    border-radius: 50%;
+}
+
+
+/* PURPLE */
+
+.planet-purple {
+    width: 12px;
+    height: 12px;
+
+    background:
+        radial-gradient(
+            circle at 30% 30%,
+            #ddd,
+            #8d5cff,
+            #26145c
+        );
+
+    box-shadow:
+        0 0 15px
+        rgba(150,100,255,0.8);
+}
+
+
+/* BLUE */
+
+.planet-blue {
+    width: 17px;
+    height: 17px;
+
+    background:
+        radial-gradient(
+            circle at 30% 30%,
+            #d8ffff,
+            #35a9d8,
+            #06345b
+        );
+
+    box-shadow:
+        0 0 18px
+        rgba(60,190,255,0.8);
+}
+
+
+/* ORANGE */
+
+.planet-orange {
+    width: 10px;
+    height: 10px;
+
+    background:
+        radial-gradient(
+            circle at 30% 30%,
+            #fff1c7,
+            #ff8b3d,
+            #6d1d0b
+        );
+
+    box-shadow:
+        0 0 15px
+        rgba(255,140,60,0.8);
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 700px) {
+
+    .opening-content {
+        width: 94%;
+    }
+
+    h1 {
+        font-size: 42px;
+    }
+
+    .subtitle {
+        font-size: 13px;
+    }
+
+    .planet {
+        width: 80px;
+        height: 80px;
+    }
+
+    .planet-ring {
+        width: 110px;
+        height: 30px;
+
+        border-width: 4px;
+    }
+
+    .planet-label {
+        top: 92px;
+
+        font-size: 7px;
+
+        letter-spacing: 2px;
+    }
+
+    .planet-one {
+        left: 5%;
+        top: 30%;
+    }
+
+    .planet-two {
+        left: 38%;
+        top: 58%;
+    }
+
+    .planet-three {
+        right: 5%;
+        top: 30%;
+    }
+
+    .spaceship {
+        font-size: 35px;
+    }
+
+    .journey-text {
+        top: 7%;
+
+        width: 260px;
+    }
+
+    .journey-text h2 {
+        font-size: 25px;
+    }
+
+    .journey-text p {
+        font-size: 11px;
+    }
+
+    .progress {
+        bottom: 18px;
+    }
+
+    .memory-gallery {
+        width: 100%;
+        max-width: 330px;
+
+        height: 145px;
+    }
+
+    .memory-photo {
+        width: 55px;
+        height: 68px;
+    }
+
+    .photo-1 {
+        left: 8%;
+    }
+
+    .photo-2 {
+        right: 8%;
+    }
+
+    .photo-3 {
+        left: 18%;
+    }
+
+    .photo-4 {
+        right: 18%;
+    }
+
+    #personalText {
+        font-size: 11px;
+
+        line-height: 1.55;
+
+        max-width: 330px;
+    }
+
+    .personal-content {
+        width: 94%;
+    }
+
+    .signal {
+        font-size: 8px;
+
+        letter-spacing: 3px;
+    }
+}
+
+<audio
+    id="music1"
+    controls
+    preload="auto"
+    src="lagu1.mp3">
+</audio>
+
+<audio
+    id="music2"
+    controls
+    preload="auto"
+    src="lagu2.mp3">
+</audio>
